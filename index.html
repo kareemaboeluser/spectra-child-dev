@@ -162,16 +162,16 @@ h3{font-size:20px;font-weight:700}
     <div class="col">
       <h2>البرامج</h2>
       <ul class="progs" id="progs">
-        <li data-age="early mid school"><b>التدخل المبكر</b><span class="tag">كل الأعمار</span><p>برنامج يبدأ مبكرًا مع أول علامة تأخر في النمو، ويُبنى على تقييم أولي.</p></li>
-        <li data-age="early mid school"><b>تحليل السلوك التطبيقي (ABA)</b><span class="tag">كل الأعمار</span><p>من برامج القسم السلوكي التي ينشرها المركز.</p></li>
-        <li data-age="early mid school"><b>النطق واللغة</b><span class="tag">كل الأعمار</span><p>تقييم وعلاج لتأخر الكلام واللغة والتواصل.</p></li>
-        <li data-age="early mid school"><b>العلاج الوظيفي</b><span class="tag">كل الأعمار</span><p>للتعامل مع صعوبات التكامل الحسي والمهارات اليومية.</p></li>
-        <li data-age="early mid"><b>التغذية والبلع</b><span class="tag">حتى ٦ سنوات</span><p>لصعوبات الأكل والبلع عند الأطفال الصغار.</p></li>
-        <li data-age="mid school"><b>برنامج الوالدين (PCIT)</b><span class="tag">٣ سنوات وأكثر</span><p>تدريب للوالدين على إدارة السلوك اليومي.</p></li>
-        <li data-age="mid school"><b>الدراما العلاجية وRDI</b><span class="tag">٣ سنوات وأكثر</span><p>من برامج القسم السلوكي، تعتمد على التفاعل الاجتماعي.</p></li>
-        <li data-age="school"><b>الدعم الأكاديمي والتعلمي</b><span class="tag">سن المدرسة</span><p>دعم للمهارات الدراسية وصعوبات التعلم.</p></li>
-        <li data-age="school"><b>التربية البدنية المعدلة</b><span class="tag">سن المدرسة</span><p>نشاط حركي معدّل يناسب قدرات الطفل.</p></li>
-        <li data-age="school"><b>الجاهزية للمدرسة</b><span class="tag">قبل الدخول</span><p>برنامج من البرامج المتكاملة التي ينشرها المركز.</p></li>
+        <li data-ages="early mid school"><b>التدخل المبكر</b><span class="tag">كل الأعمار</span><p>برنامج يبدأ مبكرًا مع أول علامة تأخر في النمو، ويُبنى على تقييم أولي.</p></li>
+        <li data-ages="early mid school"><b>تحليل السلوك التطبيقي (ABA)</b><span class="tag">كل الأعمار</span><p>من برامج القسم السلوكي التي ينشرها المركز.</p></li>
+        <li data-ages="early mid school"><b>النطق واللغة</b><span class="tag">كل الأعمار</span><p>تقييم وعلاج لتأخر الكلام واللغة والتواصل.</p></li>
+        <li data-ages="early mid school"><b>العلاج الوظيفي</b><span class="tag">كل الأعمار</span><p>للتعامل مع صعوبات التكامل الحسي والمهارات اليومية.</p></li>
+        <li data-ages="early mid"><b>التغذية والبلع</b><span class="tag">حتى ٦ سنوات</span><p>لصعوبات الأكل والبلع عند الأطفال الصغار.</p></li>
+        <li data-ages="mid school"><b>برنامج الوالدين (PCIT)</b><span class="tag">٣ سنوات وأكثر</span><p>تدريب للوالدين على إدارة السلوك اليومي.</p></li>
+        <li data-ages="mid school"><b>الدراما العلاجية وRDI</b><span class="tag">٣ سنوات وأكثر</span><p>من برامج القسم السلوكي، تعتمد على التفاعل الاجتماعي.</p></li>
+        <li data-ages="school"><b>الدعم الأكاديمي والتعلمي</b><span class="tag">سن المدرسة</span><p>دعم للمهارات الدراسية وصعوبات التعلم.</p></li>
+        <li data-ages="school"><b>التربية البدنية المعدلة</b><span class="tag">سن المدرسة</span><p>نشاط حركي معدّل يناسب قدرات الطفل.</p></li>
+        <li data-ages="school"><b>الجاهزية للمدرسة</b><span class="tag">قبل الدخول</span><p>برنامج من البرامج المتكاملة التي ينشرها المركز.</p></li>
       </ul>
       <p class="count">البرامج الظاهرة الآن: <em id="progCount">١٠</em></p>
     </div>
@@ -200,14 +200,14 @@ h3{font-size:20px;font-weight:700}
 </footer>
 <script>
 (function(){
-  var btns=[].slice.call(document.querySelectorAll('[data-age]')),
+  var btns=[].slice.call(document.querySelectorAll('.ages button')),
       items=[].slice.call(document.querySelectorAll('#progs li')),
       out=document.getElementById('progCount'),
       ar=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩','١٠'];
   function apply(k){
     var n=0;
     items.forEach(function(li){
-      var show=li.dataset.age.split(' ').indexOf(k)>-1;
+      var show=li.dataset.ages.split(' ').indexOf(k)>-1;
       li.hidden=!show; if(show) n++;
     });
     out.textContent=ar[n];

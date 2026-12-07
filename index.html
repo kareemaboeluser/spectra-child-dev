@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>سبكترا مصر — تنمية وتطوّر الطفل</title>
+<meta name="description" content="سبكترا مصر في التجمع الخامس: تقييم وتأهيل نمو الطفل — تحليل السلوك التطبيقي، النطق واللغة، العلاج الوظيفي، التغذية والبلع، والتدخل المبكر.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<style>
+:root{
+  --red:#DA291C; --green:#007F3B; --navy:#003087; --blue:#005EB8;
+  --white:#FFFFFF; --ink:#0B0C0C; --mute:#4C6272; --line:#B1B4B6; --pale:#F0F4F5;
+  --ar:'IBM Plex Sans Arabic',system-ui,sans-serif; --lat:'Source Sans 3',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;padding-top:26px;background:var(--white);color:var(--ink);font-family:var(--ar);font-size:18px;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:var(--blue);text-decoration:underline;text-underline-offset:2px}
+h1,h2,h3,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+:focus-visible{outline:3px solid #FFDD00;outline-offset:0;box-shadow:0 0 0 6px var(--ink)}
+.col{width:min(960px,100% - 32px);margin-inline:auto}
+.prose{max-width:660px}
+@media(max-width:640px){.col{width:calc(100% - 24px)}}
+
+.dbar{position:fixed;inset-block-start:0;inset-inline:0;height:26px;z-index:80;display:flex;align-items:center;justify-content:center;background:#0B0C0C;color:#DDE5E8;font-size:11.5px}
+
+.hd{border-bottom:1px solid var(--line);background:var(--white)}
+.hd__in{display:flex;align-items:center;gap:20px;padding-block:14px;flex-wrap:wrap}
+.hd__n{font-weight:700;font-size:20px;color:var(--navy);text-decoration:none}
+.hd__n span{font-family:var(--lat);font-weight:700}
+.hd__tel{margin-inline-start:auto;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;background:var(--green);color:#fff;font-weight:700;text-decoration:none;border-radius:0}
+.hd__tel:hover{background:#00662F}
+
+.alert{background:var(--red);color:#fff;padding-block:14px;font-weight:700}
+.alert p{display:flex;gap:10px;align-items:flex-start}
+.alert svg{flex:none;margin-top:3px}
+
+section{padding-block:64px}
+@media(max-width:640px){section{padding-block:48px}}
+h1{font-size:clamp(30px,4.4vw,40px);line-height:1.2;font-weight:700;color:var(--ink)}
+h2{font-size:clamp(26px,3.2vw,32px);line-height:1.25;font-weight:700;color:var(--navy)}
+h3{font-size:20px;font-weight:700}
+.lead{margin-top:16px;font-size:19px;color:var(--mute);max-width:660px}
+
+/* task card */
+.task{margin-top:32px;border:2px solid var(--navy);padding:0}
+.task__h{background:var(--navy);color:#fff;padding:16px 20px;font-weight:700;font-size:20px}
+.task__b{padding:24px 20px}
+.task__b p{max-width:660px}
+.task__b .big{font-size:24px;font-weight:700;color:var(--navy);margin-top:6px}
+.task__b .big a{color:var(--navy)}
+.task__btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;font:inherit;font-weight:700;border:2px solid var(--blue);background:var(--white);color:var(--blue);cursor:pointer;text-decoration:none;transition:background 120ms linear,color 120ms linear}
+.btn:hover{background:var(--pale)}
+.btn[aria-pressed="true"],.btn--p{background:var(--blue);color:#fff}
+.btn--p:hover{background:#004B93}
+.btn--g{border-color:var(--green);color:var(--green)}
+.btn--g:hover{background:#F0F7F2}
+.btn[aria-pressed="true"].btn--g{background:var(--green);color:#fff}
+.task__out{margin-top:20px;padding-top:18px;border-top:1px solid var(--line);min-height:76px}
+.task__out .k{font-weight:700;color:var(--navy);display:block}
+.task__out .v{font-size:19px;margin-top:4px;display:block}
+
+/* cards */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
+@media(max-width:700px){.cards{grid-template-columns:1fr}}
+.card{border:1px solid var(--line);padding:22px 20px;display:flex;flex-direction:column;gap:10px}
+.card h3{color:var(--navy)}
+.card p{color:var(--mute);font-size:17px}
+.card .btn{margin-top:auto;align-self:flex-start}
+
+/* branches */
+.br{border-top:1px solid var(--line);margin-top:28px}
+.br__row{display:grid;grid-template-columns:1fr auto;gap:8px 20px;padding-block:18px;border-bottom:1px solid var(--line)}
+.br__row h3{color:var(--ink)}
+.br__row .ad{color:var(--mute);font-size:17px;grid-column:1}
+.br__row .hr{font-weight:700;color:var(--green);grid-column:2;grid-row:1 / span 2;align-self:center;text-align:start;white-space:nowrap;font-variant-numeric:tabular-nums}
+.br__row .hr.closed{color:var(--red)}
+@media(max-width:640px){.br__row{grid-template-columns:1fr}.br__row .hr{grid-column:1;grid-row:auto;align-self:start;margin-top:6px;white-space:normal}}
+
+.note{margin-top:24px;padding:18px 20px;background:var(--pale);border-inline-start:6px solid var(--blue);color:var(--ink)}
+.note p{max-width:660px}
+
+.ft{border-top:1px solid var(--line);padding-block:36px 44px;color:var(--mute);font-size:15px}
+.ft__in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:flex-end}
+.ft b{color:var(--ink)}
+.ft .line{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;line-height:1.7}
+.band{margin:0}
+.band img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+
+.ages{display:flex;gap:0;border:2px solid var(--navy);margin-top:24px}
+.ages button{flex:1;font:inherit;font-weight:700;min-height:56px;border:0;border-inline-end:1px solid var(--line);background:var(--white);color:var(--navy);cursor:pointer;transition:background 120ms linear,color 120ms linear}
+.ages button:last-child{border-inline-end:0}
+.ages button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.progs{margin-top:22px;border-top:2px solid var(--navy)}
+.progs li{display:grid;grid-template-columns:1fr auto;gap:10px 18px;padding-block:18px;border-bottom:1px solid var(--line)}
+.progs b{color:var(--ink);font-size:18px}
+.progs p{color:var(--mute);font-size:16.5px;grid-column:1}
+.progs .tag{font-size:14px;font-weight:700;color:var(--blue);border:1px solid var(--blue);padding:4px 10px;align-self:start;white-space:nowrap}
+.progs li[hidden]{display:none}
+.count{margin-top:14px;color:var(--mute);font-size:16px}
+.count em{font-style:normal;font-family:var(--lat);font-variant-numeric:tabular-nums;color:var(--blue);font-weight:700}
+.cond{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.cond span{border:1px solid var(--line);padding:8px 14px;font-size:16px;color:var(--ink);background:var(--white)}
+.skip{position:absolute;inset-inline-start:-9999px}
+.skip:focus{inset-inline-start:12px;top:34px;z-index:90;background:#FFDD00;color:#0B0C0C;padding:10px 14px;font-weight:700}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<div class="dbar" role="note">نسخة تجريبية غير رسمية</div>
+
+<header class="hd">
+  <div class="col hd__in">
+    <a class="hd__n" href="#main">سبكترا مصر</a>
+    <a class="hd__tel" href="tel:+201015808250">اتصل: <span dir="ltr">0101 580 8250</span></a>
+  </div>
+</header>
+
+<div class="alert" role="alert">
+  <div class="col">
+    <p><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 1 21h22L12 2zm1 15h-2v-2h2v2zm0-4h-2V8h2v5z"/></svg>
+    <span>كل برنامج يبدأ بتقييم قبل أي خطة. المركز في التجمع الخامس، ويقدم أيضًا زيارات منزلية وجلسات أونلاين بحسب ما ينشره.</span></p>
+  </div>
+</div>
+
+<main id="main">
+  <section>
+    <div class="col">
+      <h1>تقييم وتأهيل لنمو الطفل، من أول سؤال إلى خطة واضحة</h1>
+      <p class="lead">سبكترا مصر في التجمع الخامس: برامج سلوكية ولغوية وحركية للأطفال، وتقييم متخصص قبل أي خطة، ومتابعة مع الأسرة والمدرسة. اختر عمر طفلك لترى ما ينشره المركز من برامج لهذه المرحلة.</p>
+
+      <div class="task">
+        <div class="task__h">ابدأ بمرحلة العمر</div>
+        <div class="task__b">
+          <p>ثلاث مراحل عمرية، وبرامجها كما ينشرها المركز. اضغط على المرحلة لتصفية البرامج، ثم احجز تقييمًا.</p>
+          <div class="ages" role="group" aria-label="اختر مرحلة العمر">
+            <button type="button" data-age="early" aria-pressed="true">حتى ٣ سنوات</button>
+            <button type="button" data-age="mid" aria-pressed="false">٣ – ٦ سنوات</button>
+            <button type="button" data-age="school" aria-pressed="false">٦ سنوات وأكثر</button>
+          </div>
+          <div class="task__btns">
+            <a class="btn btn--p" href="tel:+201015808250">احجز تقييمًا</a>
+            <a class="btn btn--g" href="mailto:info@spectraclinics.com">راسلنا</a>
+            <a class="btn" href="https://spectra.com.eg/ar/" rel="noopener">موقع المركز</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <figure class="band">
+    <img src="assets/img/band-abacus.jpg" alt="مكعبات خشبية للتقييم" width="1800" height="900" loading="lazy">
+  </figure>
+
+  <section style="background:var(--pale)">
+    <div class="col">
+      <h2>البرامج</h2>
+      <ul class="progs" id="progs">
+        <li data-age="early mid school"><b>التدخل المبكر</b><span class="tag">كل الأعمار</span><p>برنامج يبدأ مبكرًا مع أول علامة تأخر في النمو، ويُبنى على تقييم أولي.</p></li>
+        <li data-age="early mid school"><b>تحليل السلوك التطبيقي (ABA)</b><span class="tag">كل الأعمار</span><p>من برامج القسم السلوكي التي ينشرها المركز.</p></li>
+        <li data-age="early mid school"><b>النطق واللغة</b><span class="tag">كل الأعمار</span><p>تقييم وعلاج لتأخر الكلام واللغة والتواصل.</p></li>
+        <li data-age="early mid school"><b>العلاج الوظيفي</b><span class="tag">كل الأعمار</span><p>للتعامل مع صعوبات التكامل الحسي والمهارات اليومية.</p></li>
+        <li data-age="early mid"><b>التغذية والبلع</b><span class="tag">حتى ٦ سنوات</span><p>لصعوبات الأكل والبلع عند الأطفال الصغار.</p></li>
+        <li data-age="mid school"><b>برنامج الوالدين (PCIT)</b><span class="tag">٣ سنوات وأكثر</span><p>تدريب للوالدين على إدارة السلوك اليومي.</p></li>
+        <li data-age="mid school"><b>الدراما العلاجية وRDI</b><span class="tag">٣ سنوات وأكثر</span><p>من برامج القسم السلوكي، تعتمد على التفاعل الاجتماعي.</p></li>
+        <li data-age="school"><b>الدعم الأكاديمي والتعلمي</b><span class="tag">سن المدرسة</span><p>دعم للمهارات الدراسية وصعوبات التعلم.</p></li>
+        <li data-age="school"><b>التربية البدنية المعدلة</b><span class="tag">سن المدرسة</span><p>نشاط حركي معدّل يناسب قدرات الطفل.</p></li>
+        <li data-age="school"><b>الجاهزية للمدرسة</b><span class="tag">قبل الدخول</span><p>برنامج من البرامج المتكاملة التي ينشرها المركز.</p></li>
+      </ul>
+      <p class="count">البرامج الظاهرة الآن: <em id="progCount">١٠</em></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="col">
+      <h2>الحالات التي يذكرها المركز</h2>
+      <div class="cond">
+        <span>طيف التوحد</span><span>فرط الحركة وتشتت الانتباه</span><span>تأخر الكلام</span><span>صعوبات التعلم</span><span>الاضطرابات السلوكية</span><span>صعوبات التغذية</span><span>تأخر النمو</span><span>المعالجة الحسية</span><span>التواصل الاجتماعي</span><span>القلق وتنظيم الانفعال</span><span>الوظائف التنفيذية</span>
+      </div>
+      <p class="lead" style="margin-top:26px">ويقدم المركز كذلك تقييمًا متخصصًا ومقاييس نفسية، وزيارات منزلية، وجلسات استشارة أونلاين، بحسب ما هو منشور على موقعه.</p>
+      <div class="note"><p>هذه الصفحة تعرض برامج التقييم والتأهيل السلوكي واللغوي والحركي كما ينشرها المركز. لا تُنشر هنا أسعار ولا مواعيد، ويمكن السؤال عنها على <a href="tel:+201015808250" dir="ltr">0101 580 8250</a>.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="ft">
+  <div class="col">
+    <div class="ft__in">
+      <div><b>سبكترا مصر — تنمية وتطوّر الطفل</b><br>التجمع الخامس، القاهرة الجديدة<br><a href="tel:+201015808250" dir="ltr">+20 101 580 8250</a></div>
+      <div><a href="mailto:info@spectraclinics.com" dir="ltr">info@spectraclinics.com</a></div>
+    </div>
+    <p class="line">هذه صفحة تجريبية غير رسمية أُعدّت لعرض تصميم مقترح، وليست الموقع الرسمي للمركز. المعلومات الواردة فيها منشورة على الموقع الرسمي للمركز، ولا تُغني عن استشارة الطبيب.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var btns=[].slice.call(document.querySelectorAll('[data-age]')),
+      items=[].slice.call(document.querySelectorAll('#progs li')),
+      out=document.getElementById('progCount'),
+      ar=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩','١٠'];
+  function apply(k){
+    var n=0;
+    items.forEach(function(li){
+      var show=li.dataset.age.split(' ').indexOf(k)>-1;
+      li.hidden=!show; if(show) n++;
+    });
+    out.textContent=ar[n];
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    btns.forEach(function(x){x.setAttribute('aria-pressed', x===b?'true':'false')});
+    apply(b.dataset.age);
+  });});
+  apply('early');
+})();
+</script>
+</body>
+</html>
